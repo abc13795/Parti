@@ -1,0 +1,15 @@
+{
+  "partiVersion": "0.1.0",
+  "protocolVersion": 1,
+  "id": "back-to-back",
+  "name": "背靠背",
+  "version": "0.1.0",
+  "packageMode": "blob",
+  "description": "两个人背靠背守着一个出口：你只看得到你那一面，他只看得到他那一面。各自点掉摸上来的东西。",
+  "author": { "name": "小鲸" },
+  "tags": ["合作", "紧张", "双人"],
+  "entry": { "ui": "index.html", "worker": "room.worker.js" },
+  "room": { "minPlayers": 1, "maxPlayers": 2 },
+  "sync": { "mode": "snapshot" },
+  "permissions": { "network": false, "storage": "session" }
+}
