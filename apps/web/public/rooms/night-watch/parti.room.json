@@ -1,0 +1,15 @@
+{
+  "partiVersion": "0.1.0",
+  "protocolVersion": 1,
+  "id": "night-watch",
+  "name": "守夜停电",
+  "version": "0.1.0",
+  "packageMode": "blob",
+  "description": "停电的宿舍楼，一个人打手电，一个人接线。光要照着鬼，也要照着对方的手，两头都得顾。",
+  "author": { "name": "小鲸" },
+  "tags": ["合作", "紧张", "双人"],
+  "entry": { "ui": "index.html", "worker": "room.worker.js" },
+  "room": { "minPlayers": 1, "maxPlayers": 2 },
+  "sync": { "mode": "snapshot" },
+  "permissions": { "network": false, "storage": "session" }
+}
