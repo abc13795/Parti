@@ -1,0 +1,15 @@
+{
+  "partiVersion": "0.1.0",
+  "protocolVersion": 1,
+  "id": "thread-duo",
+  "name": "连线成双",
+  "version": "0.1.0",
+  "packageMode": "blob",
+  "description": "两个人各拉一根线的两头，让线穿过一个个移动的针眼。谁手抖一下，线就挂到墙上。",
+  "author": { "name": "小鲸" },
+  "tags": ["合作", "默契", "双人"],
+  "entry": { "ui": "index.html", "worker": "room.worker.js" },
+  "room": { "minPlayers": 1, "maxPlayers": 2 },
+  "sync": { "mode": "snapshot" },
+  "permissions": { "network": false, "storage": "session" }
+}
