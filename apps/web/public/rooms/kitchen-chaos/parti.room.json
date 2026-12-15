@@ -1,0 +1,15 @@
+{
+  "partiVersion": "0.1.0",
+  "protocolVersion": 1,
+  "id": "kitchen-chaos",
+  "name": "厨房大乱",
+  "version": "0.1.0",
+  "packageMode": "blob",
+  "description": "双人深夜食堂：一个人切菜，一个人炒菜。订单一张接一张，切慢了炒不了，炒慢了客人跑。",
+  "author": { "name": "小鲸" },
+  "tags": ["合作", "混沌", "双人"],
+  "entry": { "ui": "index.html", "worker": "room.worker.js" },
+  "room": { "minPlayers": 1, "maxPlayers": 2 },
+  "sync": { "mode": "snapshot" },
+  "permissions": { "network": false, "storage": "session" }
+}
