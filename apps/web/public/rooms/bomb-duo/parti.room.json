@@ -1,0 +1,15 @@
+{
+  "partiVersion": "0.1.0",
+  "protocolVersion": 1,
+  "id": "bomb-duo",
+  "name": "拆弹二人组",
+  "version": "0.1.0",
+  "packageMode": "blob",
+  "description": "一个人拆，一个人看说明书。拆弹的只说得出转盘上的数字，看说明的只知道规则；靠嘴把答案算出来，限时拆完三颗。",
+  "author": { "name": "小鲸" },
+  "tags": ["合作", "默契", "双人"],
+  "entry": { "ui": "index.html", "worker": "room.worker.js" },
+  "room": { "minPlayers": 1, "maxPlayers": 2 },
+  "sync": { "mode": "snapshot" },
+  "permissions": { "network": false, "storage": "session" }
+}
