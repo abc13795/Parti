@@ -1,0 +1,15 @@
+{
+  "partiVersion": "0.1.0",
+  "protocolVersion": 1,
+  "id": "plank",
+  "name": "抬杠",
+  "version": "0.1.0",
+  "packageMode": "blob",
+  "description": "两个人抬着一块板，板上滚着一颗球。谁抬高了球就往另一边滚，要一起把球稳稳送过一段又一段烂路。",
+  "author": { "name": "小鲸" },
+  "tags": ["合作", "默契", "双人"],
+  "entry": { "ui": "index.html", "worker": "room.worker.js" },
+  "room": { "minPlayers": 1, "maxPlayers": 2 },
+  "sync": { "mode": "snapshot" },
+  "permissions": { "network": false, "storage": "session" }
+}
