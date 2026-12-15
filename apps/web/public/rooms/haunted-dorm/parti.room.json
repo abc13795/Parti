@@ -1,0 +1,15 @@
+{
+  "partiVersion": "0.1.0",
+  "protocolVersion": 1,
+  "id": "haunted-dorm",
+  "name": "夜半宿舍",
+  "version": "0.1.0",
+  "packageMode": "blob",
+  "description": "双人合作守门塔防：熄灯后的旧宿舍楼，两个人躺在床上赚金币，修门、架炮台，撑过一波又一波鬼。支持两人一间和一人一间两种模式。",
+  "author": { "name": "小鲸" },
+  "tags": ["合作", "塔防", "双人"],
+  "entry": { "ui": "index.html", "worker": "room.worker.js" },
+  "room": { "minPlayers": 1, "maxPlayers": 4 },
+  "sync": { "mode": "snapshot" },
+  "permissions": { "network": false, "storage": "session" }
+}
